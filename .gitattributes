@@ -1,0 +1,7 @@
+*.sh text eol=lf
+*.cmd text eol=crlf
+*.slog -text
+evidence/diagnostics-qnx/summary.json -text
+evidence/diagnostics-qnx/measurements.csv -text
+evidence/early-start-qnx/summary.json -text
+evidence/early-start-qnx/measurements.csv -text

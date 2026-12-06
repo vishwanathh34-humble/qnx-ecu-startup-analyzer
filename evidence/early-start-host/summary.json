@@ -1,0 +1,32 @@
+{
+  "execution": "Linux/Unix host replay",
+  "pairs": 30,
+  "deadline_ms": 124,
+  "checks_per_trial": 32769,
+  "digest": "478b6fd1",
+  "provenance": {
+    "system": "Linux",
+    "release": "6.18.64",
+    "machine": "x86_64",
+    "probe_sha256": "c135bea510a200cecd49dbd9abd34a7ddf98b9e55766d9666f90a5b9281b3059",
+    "profile_sha256": "6a8ad8d4161c7f2a4f75ab948d98f16d36f9f57d9513e4caadcceb4e27531fa1"
+  },
+  "modes": {
+    "diag-index": {
+      "min_ms": 135,
+      "median_ms": 136.0,
+      "p95_ms": 138,
+      "max_ms": 139,
+      "within_budget": 0
+    },
+    "diag-early-index": {
+      "min_ms": 0,
+      "median_ms": 0.0,
+      "p95_ms": 2,
+      "max_ms": 2,
+      "within_budget": 30,
+      "median_work_complete_us": 253.5,
+      "max_work_complete_us": 2037
+    }
+  }
+}

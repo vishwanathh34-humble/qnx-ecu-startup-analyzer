@@ -1,0 +1,9 @@
+# Synthetic ECU startup fixture
+1796553599.900 ecu_startup.4104 milestones* 100 integration start
+1796553599.920 ecu_startup.4104 milestones 110 CAN manager start
+1796553599.960 ecu_startup.4104 milestones 130 cluster start
+1796553599.975 telemetry.8203 events* 120 unrelated event
+1796553600.010 ecu_startup.4104 milestones 111 CAN manager ready
+1796553600.020 ecu_startup.4104 milestones 120 diagnostics start
+1796553600.110 ecu_startup.4104 milestones 121 diagnostics ready
+1796553600.260 ecu_startup.4104 milestones 131 cluster ready

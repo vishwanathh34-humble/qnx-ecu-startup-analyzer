@@ -1,0 +1,4 @@
+# Synthetic ECU startup fixture
+106616.805 ecu_startup.72 milestones 100 integration start
+106616.805 ecu_startup.72 milestones 120 diagnostics start
+106616.807 ecu_startup.72 milestones 121 diagnostics ready checks=32769 digest=478b6fd1 work_complete_us=2037

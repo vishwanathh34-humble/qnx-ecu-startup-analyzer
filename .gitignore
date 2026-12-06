@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+/ecu-probe
+/ecu-probe-replay
+/ecu-timing-*/
+/lab-*
+/replay.html
+/replay.json

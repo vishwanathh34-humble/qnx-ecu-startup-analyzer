@@ -1,0 +1,26 @@
+{
+  "system": "Linux",
+  "machine": "x86_64",
+  "python": "3.12.16",
+  "source": "7 QNX capture records plus generated background at the anchor timestamp",
+  "records": 100007,
+  "input_bytes": 6900643,
+  "timed_scope": "parse candidate and compare with preloaded baseline, after one warm-up",
+  "samples_ms": [
+    178.788,
+    124.145,
+    127.687,
+    130.015,
+    129.416,
+    124.545,
+    123.937
+  ],
+  "median_ms": 127.687,
+  "median_records_per_second": 783220,
+  "peak_traced_python_bytes": 23114,
+  "component_verdicts": [
+    "PASS",
+    "LATE",
+    "PASS"
+  ]
+}

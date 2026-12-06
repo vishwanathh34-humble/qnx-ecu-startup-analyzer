@@ -1,0 +1,30 @@
+{
+  "execution": "QNX target",
+  "pairs": 30,
+  "deadline_ms": 250,
+  "checks_per_trial": 32769,
+  "digest": "478b6fd1",
+  "provenance": {
+    "system": "QNX",
+    "release": "8.0.0",
+    "machine": "x86pc",
+    "probe_sha256": "b55824571911f58a2f3ab52d5a6ebf03f0d2efb23511db6a99194fb370ff4b2e",
+    "profile_sha256": "a2a57f57dad49446ff8716e0d1cd4bc000f85de5a60be460b0aeadb0a783f7b6"
+  },
+  "modes": {
+    "diag-scan": {
+      "min_ms": 297,
+      "median_ms": 341.0,
+      "p95_ms": 405,
+      "max_ms": 451,
+      "within_budget": 0
+    },
+    "diag-index": {
+      "min_ms": 136,
+      "median_ms": 138.0,
+      "p95_ms": 147,
+      "max_ms": 149,
+      "within_budget": 30
+    }
+  }
+}

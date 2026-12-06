@@ -1,0 +1,18 @@
+{
+  "name": "ECU integration demo",
+  "anchor": "boot_reference",
+  "events": {
+    "boot_reference": {"set": "ecu_startup", "buffer": "milestones", "code": 100},
+    "can_start":      {"set": "ecu_startup", "buffer": "milestones", "code": 110},
+    "can_ready":      {"set": "ecu_startup", "buffer": "milestones", "code": 111},
+    "diag_start":     {"set": "ecu_startup", "buffer": "milestones", "code": 120},
+    "diag_ready":     {"set": "ecu_startup", "buffer": "milestones", "code": 121},
+    "cluster_start":  {"set": "ecu_startup", "buffer": "milestones", "code": 130},
+    "cluster_ready":  {"set": "ecu_startup", "buffer": "milestones", "code": 131}
+  },
+  "components": [
+    {"name": "CAN manager", "start": "can_start", "ready": "can_ready", "deadline_ms": 150},
+    {"name": "Diagnostics", "start": "diag_start", "ready": "diag_ready", "deadline_ms": 250},
+    {"name": "Instrument cluster", "start": "cluster_start", "ready": "cluster_ready", "deadline_ms": 500}
+  ]
+}

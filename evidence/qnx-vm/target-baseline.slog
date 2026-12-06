@@ -1,0 +1,7 @@
+1796567762.231             ecu_startup.725017           milestones*   100  integration start
+1796567762.253             ecu_startup.725017           milestones    110  CAN manager start
+1796567762.293             ecu_startup.725017           milestones    130  cluster start
+1796567762.342             ecu_startup.725017           milestones    111  CAN manager ready
+1796567762.353             ecu_startup.725017           milestones    120  diagnostics start
+1796567762.444             ecu_startup.725017           milestones    121  diagnostics ready
+1796567762.592             ecu_startup.725017           milestones    131  cluster ready

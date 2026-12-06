@@ -1,0 +1,3 @@
+1796570112.778            ecu_startup.2760730           milestones*   100  integration start
+1796570112.915            ecu_startup.2760730           milestones    120  diagnostics start
+1796570113.143            ecu_startup.2760730           milestones    121  diagnostics ready checks=32769 digest=478b6fd1

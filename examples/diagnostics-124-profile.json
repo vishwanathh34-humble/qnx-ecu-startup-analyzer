@@ -1,0 +1,12 @@
+{
+  "name": "Diagnostic route validation, 124 ms",
+  "anchor": "boot_reference",
+  "events": {
+    "boot_reference": {"set": "ecu_startup", "buffer": "milestones", "code": 100},
+    "diag_start": {"set": "ecu_startup", "buffer": "milestones", "code": 120},
+    "diag_ready": {"set": "ecu_startup", "buffer": "milestones", "code": 121}
+  },
+  "components": [
+    {"name": "Diagnostics", "start": "diag_start", "ready": "diag_ready", "deadline_ms": 124}
+  ]
+}

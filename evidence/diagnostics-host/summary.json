@@ -1,0 +1,23 @@
+{
+  "execution": "Linux/Unix host replay",
+  "pairs": 10,
+  "deadline_ms": 250,
+  "checks_per_trial": 32769,
+  "digest": "478b6fd1",
+  "modes": {
+    "diag-scan": {
+      "min_ms": 297,
+      "median_ms": 330.0,
+      "p95_ms": 370,
+      "max_ms": 370,
+      "within_budget": 0
+    },
+    "diag-index": {
+      "min_ms": 135,
+      "median_ms": 136.0,
+      "p95_ms": 136,
+      "max_ms": 136,
+      "within_budget": 10
+    }
+  }
+}
