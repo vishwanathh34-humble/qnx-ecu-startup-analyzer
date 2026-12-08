@@ -1,0 +1,52 @@
+{
+  "reference_revision": "ba3ff36cd0286a138198c9c8a8cd3464ec2557d3",
+  "method": "Host replay of published QNX captures. No live guest, ECU or human participant.",
+  "tutorial": {
+    "baseline_exit": 0,
+    "late_exit": 1,
+    "missing_exit": 2,
+    "matched_published_regression_json": true
+  },
+  "routing": {
+    "captures_checked": 60,
+    "budget_ms": 250,
+    "modes": {
+      "diag-scan": {
+        "min_ms": 297,
+        "median_ms": 341.0,
+        "p95_ms": 405,
+        "max_ms": 451,
+        "within_budget": 0
+      },
+      "diag-index": {
+        "min_ms": 136,
+        "median_ms": 138.0,
+        "p95_ms": 147,
+        "max_ms": 149,
+        "within_budget": 30
+      }
+    }
+  },
+  "early_start": {
+    "captures_checked": 60,
+    "budget_ms": 124,
+    "modes": {
+      "diag-index": {
+        "min_ms": 136,
+        "median_ms": 139.0,
+        "p95_ms": 144,
+        "max_ms": 145,
+        "within_budget": 0
+      },
+      "diag-early-index": {
+        "min_ms": 0,
+        "median_ms": 1.0,
+        "p95_ms": 2,
+        "max_ms": 2,
+        "within_budget": 30,
+        "median_work_complete_us": 677.0,
+        "max_work_complete_us": 2074
+      }
+    }
+  }
+}

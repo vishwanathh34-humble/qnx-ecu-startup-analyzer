@@ -6,6 +6,8 @@ To work through the measured case, start with the [QNX startup timing codelab](C
 
 On a QNX 8.0.0 x86-64 VirtualBox guest, a diagnostic routing benchmark met the 250 ms readiness deadline in all 30 indexed trials. Scanning the same table missed it in all 30. Open the [QNX benchmark report](evidence/diagnostics-qnx/benchmark-report.html) to inspect each pair and the separate startup regression that motivated the experiment.
 
+The slowest indexed trial reached readiness at **149 ms**, leaving **101 ms** before the deadline. The index used an additional 128 KiB during validation. [Project results and architecture](docs/RESULTS.md) · [Four-page visual brief (PDF)](docs/QNX-Startup-Brief.pdf) · [Replay the 120 archived captures](docs/RESULTS.md#verify-the-results).
+
 ## Reproduce the QNX VM result
 
 Open [the measured startup report](evidence/qnx-vm/target-report.html) to inspect the timings and source line numbers. The same directory contains the original [baseline](evidence/qnx-vm/target-baseline.slog) and [regression](evidence/qnx-vm/target-regression.slog) exports from the QNX VM and the [machine-readable result](evidence/qnx-vm/target-report.json).
