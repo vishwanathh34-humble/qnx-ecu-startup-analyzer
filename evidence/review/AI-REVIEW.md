@@ -1,5 +1,7 @@
 # QNX 8.0 ECU Startup Analyzer — AI technical review
 
+[See the controlled digest experiment at 2:14 in the narrated demo](https://youtu.be/cgk8NI6kM4A?t=134). The evidence below documents the archived-data review.
+
 **Verdict.** The first three codelab exercises reproduced on Linux. The kit verifier agreed with the published results for all 120 archived QNX captures. For the 250 ms deadline, the indexed implementation passed all 30 trials. Its slowest observed result was 149 ms, leaving 101 ms of headroom.
 
 **Method.** A Codex review session ran the kit verifier in a fresh Python 3.12.16 virtual environment on Linux x86-64. A second Codex reviewer started with fresh context, its own checkout and no expected results supplied in its task. It followed the published tutorial, checked raw timestamps against the measured results and tested one altered copy. The tutorial itself includes worked answers. Both reviews used repository revision `ba3ff36cd0286a138198c9c8a8cd3464ec2557d3`. [Source revision](https://github.com/vishwanathh34-humble/qnx-ecu-startup-analyzer/tree/ba3ff36cd0286a138198c9c8a8cd3464ec2557d3)
