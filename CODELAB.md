@@ -1,5 +1,7 @@
 # Diagnose a missed startup deadline on QNX 8.0
 
+[Watch the QNX codelab demonstration at 2:02](https://youtu.be/cgk8NI6kM4A?t=122) · [Identify the capture used in each scene](docs/DEMO.md)
+
 You are reviewing a build in which Diagnostics must be ready within 250 ms of an integration event. By the end of this lab you can identify the missed milestone, test two explanations using the original timestamps and run a paired experiment on a QNX guest.
 
 **What you need.** For the first three exercises, use Python 3.9 or later and the extracted project. For the last exercise, use a running x86-64 QNX 8.0 guest reachable by SSH, Windows with QNX SDP 8.0 and the Windows OpenSSH client. The [setup guide](README.md#start-on-windows) covers the VM. Run Windows commands in Command Prompt from the folder containing `ecu_startup.py`. On Linux or macOS, substitute `python3` for `py -3` in the replay commands. After the analyzer, run `echo $?` to see its exit code. Open `lab-report.html` in your browser. The `echo %ERRORLEVEL%` and `start` lines below are for Windows Command Prompt.
