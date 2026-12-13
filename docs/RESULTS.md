@@ -1,4 +1,8 @@
 # ECU Startup Analyzer on QNX 8.0
+
+[Watch the final QNX demo](https://youtu.be/cgk8NI6kM4A) · [Match the console, browser report and archived runs to the film](DEMO.md)
+
+The direct-console demonstration shows Diagnostics ready at 213 ms and 411 ms. The report shown at 1:02 uses an earlier pair at 211 ms and 412 ms. The archived pair below has its own launch and initialization breakdown.
 ## What changed for an integration engineer
 
 A missed startup deadline leaves two different engineering choices: release the service earlier, or shorten the work it does before becoming usable. ECU Startup Analyzer separates these intervals and gives the engineer the original start and ready log lines to inspect. A profile defines each service’s markers and deadline. [Tutorial](../CODELAB.md) · [Presentation (PDF)](QNX-Startup-Brief.pdf)
@@ -17,7 +21,7 @@ The integration marker defines time zero for each capture. These are application
 
 | Question | Evidence | Decision |
 |---|---|---|
-| Where did the demo regression occur? | Diagnostics moved from 213 to 411 ms against 250 ms. Start moved from 122 to 136 ms (+14). Initialization went from 91 to 275 ms (+184). CAN and cluster still passed. | Investigate between Diagnostics start and ready. Restoring baseline initialization alone would give an estimated 227 ms. Restoring launch alone would give 397 ms. Both estimates hold the other interval fixed. [Original captures and report](../evidence/qnx-vm/) |
+| Where did the archived reference regression occur? | Diagnostics moved from 213 to 411 ms against 250 ms. Start moved from 122 to 136 ms (+14). Initialization went from 91 to 275 ms (+184). CAN and cluster still passed. | Investigate between Diagnostics start and ready. Restoring baseline initialization alone would give an estimated 227 ms. Restoring launch alone would give 397 ms. Both estimates hold the other interval fixed. [Original captures and report](../evidence/qnx-vm/) |
 | Can a routing workload meet 250 ms with the same functional checks? | In 30 alternating QNX pairs, scan passed 0/30 (median 341, maximum 451 ms) and direct index passed 30/30 (median 138, p95 147, maximum 149 ms). Each validates 32,769 lookups with the same digest. | For this generated workload, the index reduced median readiness by 203 ms. Even the slowest indexed trial had 101 ms to spare. The additional lookup table uses 128 KiB during validation. [Individual measurements](../evidence/diagnostics-qnx/measurements.csv) |
 | Can indexed Diagnostics meet a tighter 124 ms target? | In a separate 30 pairs the scheduled index passed 0/30. Starting as soon as its generated inputs were available passed 30/30 (median 1, maximum 2 ms). | A scheduled 135 ms wait already exceeds the budget. Immediate release was valid for these locally available inputs. A different service must first establish when its dependencies become available. [Measurements and completion timestamps](../evidence/early-start-qnx/) |
 
