@@ -2,6 +2,8 @@
 
 [Watch the final narrated demo](https://youtu.be/cgk8NI6kM4A) · [Read the narration](NARRATION.md) · [Download English captions](demo.en.srt) · [Open the Devpost project](https://devpost.com/software/ecu-startup-analyzer)
 
+[Download the six-slide judging deck](QNX-Judging-Evidence.pptx) · [Read the four-page engineering brief](QNX-Startup-Brief.pdf)
+
 ## Where to look in the film
 
 | Judging criterion | Watch | What the viewer can verify |
