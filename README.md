@@ -1,5 +1,7 @@
 # ECU Startup Analyzer
 
+[Watch the narrated QNX demo](https://youtu.be/cgk8NI6kM4A) · [Judging evidence by timestamp](docs/DEMO.md) · [Narration and English captions](docs/NARRATION.md)
+
 Which service missed its startup deadline, and did it launch later or spend longer initializing? This host-side developer tool answers both questions from one QNX 8 `slog2info -f` export and an optional baseline. Each component verdict includes its start and ready line numbers. The profile defines the event meanings and deadlines.
 
 To work through the measured case, start with the [QNX startup timing codelab](CODELAB.md). It includes a missed deadline, a missing readiness marker and a paired measurement on a QNX guest.
